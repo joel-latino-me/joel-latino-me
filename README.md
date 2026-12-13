@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi there, I'm Joel Latino 👋</h1>
   <h3>Junior Cloud Administrator | Junior Systems & Network Administrator</h3>
-  <p><strong>AWS (Cloud & AI) • Azure (AZ-900) • Python • Linux, PowerShell & Active Directory • Cisco CCNA 1 & 2 • Multilingual (EN/PT/ES)</strong></p>
+  <p><strong>AWS (Cloud & AI) • Azure (AZ-900) • Python • SQL • Linux, PowerShell & Active Directory • Cisco CCNA 1 & 2 • Multilingual (EN/PT/ES)</strong></p>
   <p><em>Securing infrastructure, automating Linux & Windows operations, and building cloud architectures from Porto, Portugal 🇵🇹</em></p>
 
   <p>
